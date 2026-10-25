@@ -18,7 +18,7 @@ html.dark body,.dark .web-shell,.dark .web-main,.dark .web-content {background:v
 .disclosure-grid {display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .28s cubic-bezier(.22,.8,.24,1),opacity .2s;}
 .disclosure-content {min-height:0;overflow:hidden;}
 .animated-disclosure.is-open>.disclosure-grid {grid-template-rows:1fr;opacity:1;}
-.execution-panel.is-active {position:sticky;top:12px;z-index:4;box-shadow:0 6px 20px #1018280c;}
+.execution-panel.is-active {position:relative;box-shadow:0 6px 20px #1018280c;}
 .execution-detail-body {max-height:min(30dvh,320px);overflow:auto;overscroll-behavior:contain;padding-top:12px;}
 .compatibility-details .disclosure-trigger {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;font-size:13px;font-weight:550;color:var(--theme-muted,#52617a);}
 .compatibility-details .disclosure-trigger::after{content:'⌄';transition:transform .28s;}
@@ -34,7 +34,7 @@ html.dark body,.dark .web-shell,.dark .web-main,.dark .web-content {background:v
 .draft-attachment-arrow {font-size:12px;white-space:nowrap;color:var(--theme-muted,#65758d);}
 .draft-preview-dialog .configuration-card {margin:0;}
 .unquoted-notice {font-size:12px;color:var(--theme-subtle,#7e8b9e);margin:14px 0;}
-@media(max-width:760px){.execution-panel.is-active{top:4px;}.execution-detail-body{max-height:25dvh;}.draft-attachment{gap:10px;padding:12px;}.draft-attachment-arrow{font-size:0;}.draft-attachment-arrow::after{content:'↗';font-size:16px;}}
+@media(max-width:760px){.execution-detail-body{max-height:25dvh;}.draft-attachment{gap:10px;padding:12px;}.draft-attachment-arrow{font-size:0;}.draft-attachment-arrow::after{content:'↗';font-size:16px;}}
 @media(prefers-reduced-motion:reduce){.theme-thumb,.disclosure-grid,.draft-attachment,.compatibility-details .disclosure-trigger::after {transition:none!important;}}
 
 .dark .mobile-nav{--slider-color:#34465e;}.dark .space-hero{--space-veil-start:#111720bb;--space-veil-end:#111720ed;}.dark .prompt-setup-image{filter:invert(.85);}

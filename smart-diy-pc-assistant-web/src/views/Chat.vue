@@ -203,7 +203,7 @@ async function connect() {
         if (type === "text_delta" && !run.value.answer) live.value += data.text;
         if (type === "conversation_title") {conversationTitle.value=data.title;void loadHistory();}
         if (type === "plan") plan.value = data.steps;
-        if (type === "tool_started") {step.value = toolNames[data.name] || "处理任务";executionOpen.value=true;void revealExecution();}
+        if (type === "tool_started") {step.value = toolNames[data.name] || "处理任务";executionOpen.value=true;}
         if (type === "build_updated") run.value.draft = data;
         if (type === "references") run.value.references = data.items;
         if (

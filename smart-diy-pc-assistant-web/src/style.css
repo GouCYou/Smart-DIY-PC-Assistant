@@ -1063,8 +1063,10 @@ button:focus-visible, a:focus-visible { outline: 3px solid #94b9ff; outline-offs
 .feedback-dialog .feedback-page>.panel {margin-bottom:16px;}
 .feedback-dialog .feedback-page .feedback-submit {position:static;}
 .decision-options {display:grid;gap:10px;margin-top:14px;}
-.decision-options button {border:1px solid var(--theme-border,#dce3ed);background:white;border-radius:12px;text-align:left;padding:12px 16px;line-height:1.65;color:var(--theme-text,#364256);}
+.decision-options button {border:1px solid var(--theme-border,#dce3ed);background:var(--theme-surface,#fff);border-radius:12px;text-align:left;padding:12px 16px;line-height:1.65;color:var(--theme-text,#364256);transition:background-color .18s,border-color .18s;}
 .decision-options button:hover {background:var(--theme-soft,#f1f4f8);border-color:var(--theme-border,#b8c5d6);}
+.decision-options button:disabled {opacity:.6;cursor:wait;}
+@media(prefers-reduced-motion:reduce){.decision-options button{transition:none;}}
 @media(max-width:760px){.message.assistant {max-width:96%;}.message.user .message-body {max-width:86%;}.execution-panel {max-width:96%;}.main-navigation-toggle {display:none;}}
 
 button.feedback-mine {border:0;background:transparent;padding:4px 0;}
