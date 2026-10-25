@@ -5,3 +5,7 @@ A responsive Vue 3 PC-building application with a Python Agent backend (FastAPI,
 The former uni-app client and Java AI/market services have been replaced. Business data remains in MySQL. Agent conversations, preferences, runs, events and graph checkpoints use persistent SQLite storage for a single-worker deployment. Semantic retrieval is optional and requires an embedding model.
 
 See the [main README](../README.md) and [Agent documentation](../smart-diy-pc-assistant-agent/README.md) for setup, deployment, testing and explicit legacy data import. No legacy production tables are automatically dropped.
+
+## UI screenshots
+
+See the [desktop and mobile screenshots](../README.md#界面演示) of the current Vue 3 client (2026-10-25).

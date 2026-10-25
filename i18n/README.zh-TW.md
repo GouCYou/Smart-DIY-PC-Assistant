@@ -5,3 +5,7 @@
 原 uni-app 與 Java AI／行情模組已移除。現有業務 MySQL 可繼續使用；舊 AI 對話、記憶及設定有明確匯入腳本，不自動刪除歷史資料表。
 
 啟動、部署及測試方式請參閱[主要文件](../README.md)與[Python 服務文件](../smart-diy-pc-assistant-agent/README.md)。
+
+## 介面演示
+
+目前 Vue 3 使用者端的[電腦與手機實際截圖](../README.md#界面演示)（2026-10-25）。

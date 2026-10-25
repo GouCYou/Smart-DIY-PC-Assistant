@@ -11,6 +11,16 @@
 | `shared/` | 两个 Web 应用共享的 API 客户端和类型 |
 | `deployment/` | 容器构建与 Nginx / SSE 代理 |
 
+## 界面演示
+
+以下为当前 Vue 3 用户端的实际截图（2026-10-25，代码版本 `8967039`），PC 端为 1440 × 960，移动端为 390 × 844。同一套页面按屏幕宽度自动适配；点击图片可查看原图。
+
+| 功能 | PC 端 | 移动端 |
+|---|---|---|
+| AI 装机首页 | <a href="docs/screenshots/current/desktop-chat.png"><img src="docs/screenshots/current/desktop-chat.png" alt="PC 端 AI 装机首页，包含历史会话侧栏、需求入口与消息输入框" width="720"></a> | <a href="docs/screenshots/current/mobile-chat.png"><img src="docs/screenshots/current/mobile-chat.png" alt="移动端 AI 装机首页，包含历史入口、需求入口与底部导航" width="240"></a> |
+| 预算与装机需求 | <a href="docs/screenshots/current/desktop-requirements.png"><img src="docs/screenshots/current/desktop-requirements.png" alt="PC 端预算与装机需求设置弹窗" width="720"></a> | <a href="docs/screenshots/current/mobile-requirements.png"><img src="docs/screenshots/current/mobile-requirements.png" alt="移动端预算、使用场景与硬件偏好设置" width="240"></a> |
+| 硬件资讯 | <a href="docs/screenshots/current/desktop-news.png"><img src="docs/screenshots/current/desktop-news.png" alt="PC 端硬件资讯瀑布流列表" width="720"></a> | <a href="docs/screenshots/current/mobile-news.png"><img src="docs/screenshots/current/mobile-news.png" alt="移动端硬件资讯单列列表" width="240"></a> |
+
 ## Agent 工作流
 
 用户描述目标 → 整理计划 → 必要时追问并暂停 → 查询知识/硬件/商品 → 校验与调整 → 生成配置草稿 → 用户保存。
