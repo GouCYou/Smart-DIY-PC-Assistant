@@ -37,7 +37,7 @@
 ## Execution repair (2026-10-21)
 - The 18,000 CNY gaming task failed because a hard RuntimeError was raised when the 20-call tool budget was exhausted, not because the old model ID was invalid. The exception is present in the checkpoint error channel. Tool budget exhaustion now returns a handled ToolException to the model, reserves calls for draft validation and asks it to finish from existing evidence; normal budget defaults to 48. Never remove hard time/step limits.
 - Runtime separates public work summaries from final answers with model-turn events. The UI puts plans and summaries into closed details elements, shows completed/started tool counts, and left-aligns user message text. These are execution summaries, not hidden model reasoning.
-- User selected `moonshotai/kimi-k3-free` after trying the proposed DeepSeek replacement. The account model catalog and a real ping tool call verified availability. Keep the user-selected free model; do not silently fall back to paid models. Provider's own page warns of possible free-tier limits/outages.
+- User switched the production model to `qiniu/conatus-free` on 2026-10-26, replacing the previously selected `moonshotai/kimi-k3-free`. The account model catalog and a real ping tool call verified the new model before updating persistent Agent settings. Keep the user-selected free model; do not silently fall back to other or paid models. Free-tier limits/outages may still occur.
 
 ## Chat UI and legacy compatibility (2026-10-21)
 - No global breadcrumb/top header. In the expanded desktop navigation footer, order is avatar/nickname, notifications, arrow. The global navigation fold button belongs beside the main page/chat title, outside both sidebars. It uses the same shared collapsed state on all routes.
